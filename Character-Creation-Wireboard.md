@@ -12,6 +12,14 @@ Name Style:
 - [ ] Eastern (Sur-Fore)
 - [ ] Single (Given)
 
+Real-World Origins:
+- [ ] British
+- [ ] Chinese
+- [ ] French
+- [ ] Irish
+- [ ] Portugese
+- [ ] Spanish
+
 Aliases
 - [ ] Known As (Fore "The Nick" Sur)
 - [ ] Fake Name (Fore "Alt Fore" Sur)
