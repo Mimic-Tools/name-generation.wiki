@@ -27,4 +27,5 @@ Birth Location
 Position
 - [ ] Noble
 - [ ] Royalty
+- [ ] Region-Associated (Name "of the place")
 
