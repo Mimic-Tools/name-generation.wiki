@@ -1,0 +1,30 @@
+An example form for creating a character
+
+### Character Creation
+
+Gender: 
+- [ ] Male
+- [ ] Female
+- [X] Neutral
+
+Name Style: 
+- [X] Western (Fore-Sur)
+- [ ] Eastern (Sur-Fore)
+- [ ] Single (Given)
+
+Aliases
+- [ ] Known As (Fore "The Nick" Sur)
+- [ ] Fake Name (Fore "Alt Fore" Sur)
+
+Birth Location
+- [ ] Mountain/Cave
+- [ ] Aquatic
+- [ ] Urban
+- [ ] Plains/Grassland
+- [ ] Hills
+- [ ] Volcano
+
+Position
+- [ ] Noble
+- [ ] Royalty
+
