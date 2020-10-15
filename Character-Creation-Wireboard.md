@@ -2,17 +2,17 @@ An example form for creating a character
 
 ### Character Creation
 
-Gender: 
+Gender (Checkboxes, Multiple Options Allowed): 
 - [ ] Male
 - [ ] Female
 - [X] Neutral
 
-Name Style: 
+Name Style (Dropdown, Only One Option): 
 - [X] Western (Fore-Sur)
 - [ ] Eastern (Sur-Fore)
 - [ ] Single (Given)
 
-Real-World Origins:
+Real-World Origins (Checkboxes, Multiple Options Allowed):
 - [ ] British
 - [ ] Chinese
 - [ ] French
@@ -20,11 +20,11 @@ Real-World Origins:
 - [ ] Portugese
 - [ ] Spanish
 
-Aliases
+Aliases (Dropdown, Only one choice):
 - [ ] Known As (Fore "The Nick" Sur)
 - [ ] Fake Name (Fore "Alt Fore" Sur)
 
-Birth Location
+Birth Location (Checkbox, Multiple Choice Allowed)
 - [ ] Mountain/Cave
 - [ ] Aquatic
 - [ ] Urban
@@ -32,7 +32,7 @@ Birth Location
 - [ ] Hills
 - [ ] Volcano
 
-Position
+Position (Checkbox, Multiple Choice Allowed)
 - [ ] Noble
 - [ ] Royalty
 - [ ] Region-Associated (Name "of the place")
