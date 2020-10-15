@@ -37,3 +37,6 @@ Position
 - [ ] Royalty
 - [ ] Region-Associated (Name "of the place")
 
+**submit button**
+
+Your Character is: |??????|
