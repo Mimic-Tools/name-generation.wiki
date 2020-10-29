@@ -7,15 +7,14 @@ Under Construction
 Initial Selection:
 
 * Arctic / **Tundra**
-* **Aquatic** / Water Plane /Coastal
+* **Aquatic** / Water Plane / Coastal / Underwater
 * Desert
 * **Forest** / Fae
 * Grassland / **Plains**
 * Hill
 * **Mountain** / Earth Plane
 * Swamp
-* Underdark
-* Underwater / Cave / **Underground**
+* Underdark  / Cave / **Underground**
 * Urban (Fantasy) / Town
 * **Volcanic** / Fire Plane
 * **Sky** / Air Plane
