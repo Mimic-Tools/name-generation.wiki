@@ -7,8 +7,7 @@ Under Construction
 Initial Selection:
 
 * Arctic / **Tundra**
-* **Aquatic** / Water Plan
-* Coastal
+* **Aquatic** / Water Plane /Coastal
 * Desert
 * **Forest** / Fae
 * Grassland / **Plains**
